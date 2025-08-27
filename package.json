@@ -1,0 +1,29 @@
+{
+  "name": "pageclip-restapi",
+  "version": "1.0.0",
+  "description": "simple pageclip.co RESTAPI server that return the number of entries on specific form.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omarcostahamido/pageclip-RESTAPI.git"
+  },
+  "keywords": [
+    "pageclip",
+    "REST",
+    "API"
+  ],
+  "author": "OCH",
+  "license": "AGPL-3.0-or-later",
+  "bugs": {
+    "url": "https://github.com/omarcostahamido/pageclip-RESTAPI/issues"
+  },
+  "homepage": "https://github.com/omarcostahamido/pageclip-RESTAPI#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "pageclip": "^1.0.0"
+  }
+}
