@@ -20,6 +20,16 @@ const pageclip = new Pageclip(PAGECLIP_API_KEY);
 const app = express();
 const PORT = 3000;
 
+// Add CORS middleware to allow cross-origin requests
+app.use((req, res, next) => {
+    // This allows requests from any origin. For production,
+    // you should replace '*' with the specific domain of your front-end.
+    res.setHeader('Access-Control-Allow-Origin', '*');
+    res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
+    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+    next();
+});
+
 // Root endpoint to fetch and return the number of items.
 app.get('/', async (req, res) => {
     try {
